@@ -1,6 +1,7 @@
 package com.programacion4.unidad3ej4.config.exceptions;
 
 import java.util.List;
+
 import org.springframework.http.HttpStatus;
 
 public class BadRequestException extends CustomException {
